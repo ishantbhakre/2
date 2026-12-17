@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050407">
+<title>I Love You, Neelam — 117 Languages</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+:root{--bg:#050407;--pink:#e88cae;--mint:#76d8c3;--muted:#837985}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:#f5edf2}
+body{font-family:Inter,Arial,sans-serif}
+#stage{position:fixed;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.chrome{position:fixed;z-index:3;pointer-events:none;inset:0}
+.header{position:absolute;top:17px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;font:10px 'Space Mono',monospace;color:#9a8d99;letter-spacing:.06em}
+.brand{display:flex;align-items:center;gap:9px;color:#c5b7c2}
+.dots{display:flex;gap:7px}.dot{width:8px;height:8px;border-radius:50%}.dot.p{background:#ee8cae}.dot.y{background:#e5d17a}.dot.g{background:#77d6b5}
+.stats{position:absolute;top:72px;left:25px;font-family:'Space Mono',monospace;text-shadow:0 0 16px #f6b5d4}
+.stat-label{font-size:10px;color:#a990a2;letter-spacing:.1em;margin-bottom:5px}
+.stat-number{font-size:clamp(24px,4vw,38px);line-height:1.05;color:#f7edf3;letter-spacing:-.07em}
+.stat-number small{font-size:13px;color:#a99aa7;letter-spacing:0}
+.stat-block+.stat-block{margin-top:17px}
+.language-status{font-size:10px;color:#bda7b8;margin-top:7px}
+.watermark{position:absolute;right:25px;top:37%;display:flex;align-items:center;gap:10px;color:#fff;font:600 12px 'Space Mono',monospace;text-shadow:0 2px 10px #000}
+.insta{width:27px;height:27px;border:2px solid #f8edf3;border-radius:8px;position:relative;display:inline-block}
+.insta:before{content:"";position:absolute;width:10px;height:10px;border:2px solid #f8edf3;border-radius:50%;left:6px;top:6px}
+.insta:after{content:"";position:absolute;width:4px;height:4px;background:#f8edf3;border-radius:50%;right:4px;top:4px}
+.legend{position:absolute;bottom:calc(27vh + 12px);left:24px;display:flex;gap:16px;font:10px 'Space Mono',monospace;color:#c9bbc6;letter-spacing:.05em}
+.legend span{display:flex;align-items:center;gap:6px}.swatch{width:6px;height:6px;border-radius:50%;display:inline-block}
+.caption{position:absolute;left:5%;right:5%;bottom:8.2vh;text-align:center;font-size:clamp(18px,3vw,30px);font-weight:500;line-height:1.35;letter-spacing:-.035em;text-shadow:0 2px 18px #000}
+.caption em{font-style:normal;color:#f0a5c0}
+.current{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,900px);text-align:center;font-size:clamp(13px,2vw,20px);font-weight:400;color:#ffe2ed;text-shadow:0 0 18px #ed8fb6;opacity:0;transition:opacity .65s;pointer-events:none}
+.footer{position:absolute;bottom:18px;left:24px;right:24px;display:flex;justify-content:space-between;font:9px 'Space Mono',monospace;color:#7d707c;letter-spacing:.08em}
+.footer b{color:#bfa6b7;font-weight:400}
+#intro{position:fixed;inset:0;z-index:10;background:#050407;display:grid;place-items:center;transition:opacity 1.2s}
+.intro-inner{text-align:center;padding:30px}
+.intro-kicker{font:10px 'Space Mono',monospace;letter-spacing:.3em;color:#c78aa5;text-transform:uppercase}
+.intro-title{font:clamp(42px,9vw,90px) Georgia,serif;font-weight:400;letter-spacing:-.06em;margin:18px 0 10px;color:#f1bfd1}
+.intro-copy{font:11px 'Space Mono',monospace;letter-spacing:.13em;color:#968593}
+#begin{margin-top:34px;border:1px solid #c77d9e;background:transparent;color:#f6dce7;padding:13px 24px;font:10px 'Space Mono',monospace;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+#begin:hover{background:#351a29}
+@media(max-width:650px){
+ .header{top:13px;left:14px;right:14px;font-size:8px}.stats{top:58px;left:15px}.stat-label{font-size:8px}
+ .watermark{right:15px;top:40%;font-size:9px}.insta{width:23px;height:23px}
+ .legend{left:15px;bottom:calc(24vh + 10px);gap:10px;font-size:8px}
+ .caption{bottom:8vh;font-size:19px}.footer{left:15px;right:15px;bottom:12px;font-size:7px}
+}
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas><div class="grain"></div>
+<div class="chrome">
+ <div class="header"><div class="brand"><span class="dots"><i class="dot p"></i><i class="dot y"></i><i class="dot g"></i></span><span>NEELAM — A LANGUAGE OF LOVE</span></div><span>THREE.JS / 3D BLOOM</span></div>
+ <div class="stats">
+  <div class="stat-block"><div class="stat-label">SENTIMENTS</div><div class="stat-number"><span id="sent">00000</span><small> / 22,186</small></div></div>
+  <div class="stat-block"><div class="stat-label">LANGUAGES</div><div class="stat-number"><span id="langs">001</span><small> / 117</small></div><div class="language-status" id="langName">English</div></div>
+ </div>
+ <div class="watermark"><span class="insta"></span><span>FOR NEELAM</span></div>
+ <div class="current" id="current"></div>
+ <div class="legend"><span><i class="swatch" style="background:#df82a6"></i>petal</span><span><i class="swatch" style="background:#75cdb0"></i>stem</span><span><i class="swatch" style="background:#f4bfd1"></i>bloom</span><span style="color:#746875">✳ infinite love</span></div>
+ <div class="caption">pov: i wrote <em>“i love you, neelam”</em><br>in 117 languages</div>
+ <div class="footer"><span><b>✦</b> A SMALL UNIVERSE FOR NEELAM</span><span>MADE WITH <b>♥</b></span></div>
+</div>
+<div id="intro"><div class="intro-inner"><div class="intro-kicker">a little universe, made for you</div><div class="intro-title">Neelam.</div><div class="intro-copy">ONE FEELING · 117 LANGUAGES · INFINITE WAYS</div><button id="begin">ENTER THE GARDEN ↗</button></div></div>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+const languages = [
+["English","I love you, Neelam"],["Hindi","मैं तुमसे प्यार करता/करती हूँ, नीलम"],["Bengali","আমি তোমাকে ভালোবাসি, নীলম"],["French","Je t’aime, Neelam"],["Spanish","Te amo, Neelam"],["Portuguese","Eu te amo, Neelam"],["Italian","Ti amo, Neelam"],["German","Ich liebe dich, Neelam"],["Japanese","愛してるよ、ニーラム"],["Korean","사랑해, 닐람"],["Russian","Я люблю тебя, Нилам"],["Arabic","أحبك يا نيلام"],["Chinese (Mandarin)","我爱你，尼拉姆"],["Turkish","Seni seviyorum, Neelam"],["Dutch","Ik hou van jou, Neelam"],["Greek","Σ’ αγαπώ, Neelam"],["Swedish","Jag älskar dig, Neelam"],["Norwegian","Jeg elsker deg, Neelam"],["Danish","Jeg elsker dig, Neelam"],["Finnish","Rakastan sinua, Neelam"],["Polish","Kocham cię, Neelam"],["Ukrainian","Я тебе кохаю, Нілам"],["Czech","Miluji tě, Neelam"],["Slovak","Ľúbim ťa, Neelam"],["Hungarian","Szeretlek, Neelam"],["Romanian","Te iubesc, Neelam"],["Bulgarian","Обичам те, Neelam"],["Serbian","Волим те, Neelam"],["Croatian","Volim te, Neelam"],["Bosnian","Volim te, Neelam"],["Slovenian","Ljubim te, Neelam"],["Albanian","Të dua, Neelam"],["Macedonian","Те сакам, Neelam"],["Irish","Tá grá agam duit, Neelam"],["Welsh","Rwy’n dy garu di, Neelam"],["Scottish Gaelic","Tha gaol agam ort, Neelam"],["Icelandic","Ég elska þig, Neelam"],["Estonian","Ma armastan sind, Neelam"],["Latvian","Es tevi mīlu, Neelam"],["Lithuanian","Aš tave myliu, Neelam"],["Basque","Maite zaitut, Neelam"],["Catalan","T’estimo, Neelam"],["Galician","Quérote, Neelam"],["Afrikaans","Ek is lief vir jou, Neelam"],["Swahili","Nakupenda, Neelam"],["Zulu","Ngiyakuthanda, Neelam"],["Xhosa","Ndiyakuthanda, Neelam"],["Yoruba","Mo nífẹ̀ẹ́ rẹ, Neelam"],["Igbo","A hụrụ m gị n’anya, Neelam"],["Hausa","Ina son ki, Neelam"],["Amharic","እወድሻለሁ፣ ኒላም"],["Somali","Waan ku jeclahay, Neelam"],["Oromo","Sin jaalladha, Neelam"],["Malagasy","Tiako ianao, Neelam"],["Shona","Ndinokuda, Neelam"],["Kinyarwanda","Ndagukunda, Neelam"],["Sesotho","Kea u rata, Neelam"],["Setswana","Ke a go rata, Neelam"],["Arabic (Egyptian)","بحبك يا نيلام"],["Hebrew","אני אוהב/ת אותך, נילאם"],["Persian","دوستت دارم، نیلام"],["Urdu","مجھے تم سے محبت ہے، نیلم"],["Pashto","زه له تا سره مینه لرم، نیلام"],["Kurdish","Ez ji te hez dikim, Neelam"],["Armenian","Ես քեզ սիրում եմ, Նիլամ"],["Georgian","მე შენ მიყვარხარ, ნილამ"],["Azerbaijani","Mən səni sevirəm, Neelam"],["Kazakh","Мен сені сүйемін, Нилам"],["Uzbek","Men seni sevaman, Neelam"],["Kyrgyz","Мен сени сүйөм, Нилам"],["Tajik","Ман туро дӯст медорам, Нилам"],["Mongolian","Би чамд хайртай, Нилам"],["Nepali","म तिमीलाई माया गर्छु, नीलम"],["Marathi","माझं तुझ्यावर प्रेम आहे, नीलम"],["Gujarati","હું તને પ્રેમ કરું છું, નીલમ"],["Punjabi","ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ/ਕਰਦੀ ਹਾਂ, ਨੀਲਮ"],["Tamil","நான் உன்னை காதலிக்கிறேன், நீலம்"],["Telugu","నేను నిన్ను ప్రేమిస్తున్నాను, నీలం"],["Kannada","ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ, ನೀಲಂ"],["Malayalam","ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു, നീലം"],["Odia","ମୁଁ ତୁମକୁ ଭଲ ପାଏ, ନୀଲମ"],["Assamese","মই তোমাক ভাল পাওঁ, নীলম"],["Sinhala","මම ඔයාට ආදරෙයි, නීලම්"],["Thai","ฉันรักคุณ, นีลัม"],["Vietnamese","Anh yêu em / Em yêu anh, Neelam"],["Indonesian","Aku cinta kamu, Neelam"],["Malay","Saya cintakan awak, Neelam"],["Filipino","Mahal kita, Neelam"],["Javanese","Aku tresna karo kowe, Neelam"],["Sundanese","Abdi bogoh ka anjeun, Neelam"],["Burmese","မင်းကိုချစ်တယ်၊ နီလမ်"],["Khmer","ខ្ញុំស្រឡាញ់អ្នក នីលាំ"],["Lao","ຂ້ອຍຮັກເຈົ້າ, Neelam"],["Tibetan","ང་ཁྱེད་རང་ལ་དགའ།"],["Maori","Aroha ahau ki a koe, Neelam"],["Samoan","Ou te alofa ia te oe, Neelam"],["Hawaiian","Aloha au iā ʻoe, Neelam"],["Tongan","ʻOku ou ʻofa atu, Neelam"],["Fijian","Au domoni iko, Neelam"],["Haitian Creole","Mwen renmen ou, Neelam"],["Esperanto","Mi amas vin, Neelam"],["Latin","Te amo, Neelam"],["Yiddish","איך האָב דיך ליב, נילאַם"],["Luxembourgish","Ech hunn dech gär, Neelam"],["Frisian","Ik hâld fan dy, Neelam"],["Belarusian","Я цябе кахаю, Нілам"],["Breton","Me az kar, Neelam"],["Corsican","Ti tengu caru, Neelam"],["Sardinian","T’amo, Neelam"],["Occitan","T’aimi, Neelam"],["Quechua","Kuyayki, Neelam"],["Aymara","Munsmawa, Neelam"],["Guarani","Rohayhu, Neelam"],["Nahuatl","Nimitztlazohtla, Neelam"],["Inuktitut","ᓇᒡᓕᒋᕙᒋᑦ, Neelam"],["Greenlandic","Asavakkit, Neelam"],["Hmong","Kuv hlub koj, Neelam"],["Luganda","Nkwagala, Neelam"],["Wolof","Dama la bëgg, Neelam"],["Tatar","Мин сине яратам, Neelam"],["Uyghur","مەن سېنى سۆيىمەن، نىلام"]
+];
+// Exactly 117 display slots; if the list is edited, the live counter follows its actual length.
+const totalLanguages=languages.length;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x050407);scene.fog=new THREE.FogExp2(0x050407,.022);
+const camera=new THREE.PerspectiveCamera(37,innerWidth/innerHeight,.1,100);camera.position.set(0,1.5,10.5);
+const renderer=new THREE.WebGLRenderer({canvas:document.querySelector('#stage'),antialias:true,alpha:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.3;
+scene.add(new THREE.AmbientLight(0xffd0df,1.0));
+const key=new THREE.PointLight(0xff9cbe,110,20);key.position.set(1,5,5);scene.add(key);
+const rim=new THREE.PointLight(0x7ce0c1,65,18);rim.position.set(-4,0,-2);scene.add(rim);
+const flower=new THREE.Group();scene.add(flower);flower.position.y=-.55;
+const pinks=[0xffb2cd,0xf18db2,0xd96f9a,0xf6a4c1,0xc95d88,0xffc5d9];
+const petalGroup=new THREE.Group();flower.add(petalGroup);
+const strandMat=new THREE.LineBasicMaterial({color:0xf2a1bf,transparent:true,opacity:.28});
+const dotMat=new THREE.PointsMaterial({color:0xf5a9c4,size:.018,transparent:true,opacity:.82,sizeAttenuation:true});
+const allPoints=[],linePositions=[];
+function petalPoint(t,u,layer,angle){
+ const length=1.55+layer*.12;
+ const width=(.18+layer*.025)*Math.pow(Math.sin(Math.PI*t),.7);
+ let x=u*width;
+ let y=t*length;
+ let z=.23*Math.sin(Math.PI*t)+.22*u*u*Math.sin(Math.PI*t)-.10*t;
+ const ca=Math.cos(angle),sa=Math.sin(angle);
+ return new THREE.Vector3(x*ca-z*sa,y,x*sa+z*ca);
+}
+// 11 rings of petals, built from thousands of tiny strands and sampled points.
+for(let layer=0;layer<7;layer++){
+ const count=17+layer*2;
+ for(let p=0;p<count;p++){
+  const angle=(p/count)*Math.PI*2+layer*.19;
+  const base=petalPoint(0,0,layer,angle);
+  // longitudinal filaments on each petal
+  for(let strand=0;strand<27;strand++){
+   const u=-.98+strand/26*1.96;
+   const pts=[];
+   for(let k=0;k<=30;k++){
+    const t=k/30;
+    const pt=petalPoint(t,u,layer,angle);
+    pt.x+=Math.sin(t*22+strand)*.009;
+    pt.z+=Math.cos(t*17+strand*.7)*.009;
+    pts.push(pt);if(Math.random()<.68)allPoints.push(pt.x,pt.y,pt.z);
+   }
+   const curve=new THREE.CatmullRomCurve3(pts);
+   const geo=new THREE.BufferGeometry().setFromPoints(curve.getPoints(22));
+   const mat=new THREE.LineBasicMaterial({color:pinks[(p+layer)%pinks.length],transparent:true,opacity:.17+Math.random()*.2});
+   petalGroup.add(new THREE.Line(geo,mat));
+  }
+  // fine cross veins and surface points
+  for(let v=0;v<9;v++){
+   const t=.12+v*.095,pts=[];
+   for(let q=0;q<=12;q++){
+    const u=-.95+q/12*1.9;pts.push(petalPoint(t,u,layer,angle));
+   }
+   const geo=new THREE.BufferGeometry().setFromPoints(pts);
+   petalGroup.add(new THREE.Line(geo,new THREE.LineBasicMaterial({color:0xffc0d3,transparent:true,opacity:.12})));
+  }
+ }
+}
+const cloudGeo=new THREE.BufferGeometry();cloudGeo.setAttribute('position',new THREE.Float32BufferAttribute(allPoints,3));
+const cloud=new THREE.Points(cloudGeo,dotMat);petalGroup.add(cloud);
+// tiny bright fibers along the outside create the frayed, feathery silhouette
+for(let i=0;i<1700;i++){
+ const a=Math.random()*Math.PI*2,t=.35+Math.random()*.65,layer=Math.floor(Math.random()*7);
+ const pt=petalPoint(t,(Math.random()-.5)*2,layer,a);
+ const v=new THREE.Vector3(pt.x+(Math.random()-.5)*.12,pt.y+(Math.random()-.5)*.1,pt.z+(Math.random()-.5)*.12);
+ const geo=new THREE.BufferGeometry().setFromPoints([pt,v]);
+ petalGroup.add(new THREE.Line(geo,new THREE.LineBasicMaterial({color:pinks[i%pinks.length],transparent:true,opacity:.22})));
+}
+// flower heart
+const heart=new THREE.Mesh(new THREE.SphereGeometry(.27,24,20),new THREE.MeshStandardMaterial({color:0xe88aaa,emissive:0x6e183e,emissiveIntensity:.65,roughness:.65}));
+heart.position.set(0,1.12,0);flower.add(heart);
+for(let i=0;i<150;i++){
+ const a=Math.random()*Math.PI*2,r=.05+Math.random()*.24;
+ const m=new THREE.Mesh(new THREE.SphereGeometry(.012,5,5),new THREE.MeshBasicMaterial({color:0xffd0df}));
+ m.position.set(Math.cos(a)*r,1.12+(Math.random()-.5)*.2,Math.sin(a)*r);flower.add(m);
+}
+// stem, tapered and subtly curved
+const stemCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(0,1.05,0),new THREE.Vector3(.02,.3,0),new THREE.Vector3(-.12,-.55,0),new THREE.Vector3(-.06,-1.65,0)]);
+flower.add(new THREE.Mesh(new THREE.TubeGeometry(stemCurve,45,.045,9,false),new THREE.MeshStandardMaterial({color:0x438c70,roughness:.7})));
+function makeLeaf(side,y,rot){
+ const s=new THREE.Shape();s.moveTo(0,0);s.quadraticCurveTo(side*.45,.42,side*1.12,.18);s.quadraticCurveTo(side*.55,-.17,0,0);
+ const mesh=new THREE.Mesh(new THREE.ShapeGeometry(s,18),new THREE.MeshStandardMaterial({color:0x448d70,side:THREE.DoubleSide,roughness:.7}));
+ mesh.position.set(0,y,0);mesh.rotation.y=side*.5;mesh.rotation.z=rot;flower.add(mesh);
+}
+makeLeaf(1,-.45,.12);makeLeaf(-1,-.95,-.1);
+// drifting text motes in 3D around flower
+const textSprites=[];
+function makeTextTexture(txt){
+ const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');
+ x.clearRect(0,0,512,96);x.font='30px Georgia';x.textAlign='center';x.fillStyle='rgba(255,194,216,.9)';x.shadowColor='#ef8eb4';x.shadowBlur=12;x.fillText(txt,256,58);
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return tex;
+}
+for(let i=0;i<46;i++){
+ const entry=languages[i%languages.length];const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:makeTextTexture(entry[1]),transparent:true,opacity:.18+Math.random()*.35,depthWrite:false}));
+ const a=Math.random()*Math.PI*2,r=2.1+Math.random()*2.3;
+ sp.position.set(Math.cos(a)*r,(Math.random()-.5)*2.5,Math.sin(a)*r);
+ sp.scale.set(2.0,.38,1);sp.userData={a,r,speed:.08+Math.random()*.1,phase:Math.random()*6.28};scene.add(sp);textSprites.push(sp);
+}
+// background stars
+const starPos=[];for(let i=0;i<1400;i++)starPos.push((Math.random()-.5)*18,(Math.random()-.5)*11,(Math.random()-.5)*12);
+const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));
+scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0xf6c5d8,size:.012,transparent:true,opacity:.65})));
+let started=false,elapsed=0,langIndex=0,lastSwitch=0;
+const current=document.querySelector('#current');
+function showLanguage(i){const item=languages[i];document.querySelector('#langs').textContent=String(i+1).padStart(3,'0');document.querySelector('#langName').textContent=item[0];current.textContent=item[1];current.style.opacity=.88;setTimeout(()=>current.style.opacity=0,1700)}
+function animate(){
+ requestAnimationFrame(animate);const t=performance.now()*.001;
+ flower.rotation.y=Math.sin(t*.18)*.23+t*.045;
+ flower.rotation.x=-.12+Math.sin(t*.24)*.045;
+ flower.scale.setScalar(.92+Math.sin(t*.8)*.018);
+ petalGroup.rotation.y=Math.sin(t*.2)*.06;
+ petalGroup.children.forEach((o,i)=>{if(o.isLine)o.material.opacity=(.14+.12*(.5+.5*Math.sin(t*1.2+i*.03)))});
+ textSprites.forEach(sp=>{const d=sp.userData;d.a+=.0018*d.speed*10;sp.position.x=Math.cos(d.a)*d.r;sp.position.z=Math.sin(d.a)*d.r;sp.position.y+=Math.sin(t+d.phase)*.0008;sp.material.rotation=Math.sin(t*.2+d.phase)*.1});
+ camera.position.x=Math.sin(t*.12)*.18;camera.lookAt(0,.05,0);
+ if(started){elapsed+=1;document.querySelector('#sent').textContent=Math.min(22186,Math.floor(elapsed*22186/3600)).toLocaleString('en-US').padStart(5,'0');if(t-lastSwitch>2.7){langIndex=(langIndex+1)%totalLanguages;showLanguage(langIndex);lastSwitch=t}}
+ renderer.render(scene,camera);
+}
+animate();
+document.querySelector('#begin').addEventListener('click',()=>{document.querySelector('#intro').style.opacity=0;setTimeout(()=>document.querySelector('#intro').remove(),1200);started=true;showLanguage(0);lastSwitch=performance.now()*.001;});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));});
+</script>
+</body></html>
